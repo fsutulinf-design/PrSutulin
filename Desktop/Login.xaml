@@ -1,0 +1,12 @@
+<Window x:Class="Desktop.Login" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Вход" Width="300"
+ WindowStartupLocation="CenterScreen" SizeToContent="Height" ResizeMode="NoResize" Language="ru-RU">
+ <StackPanel Margin="12">
+  <TextBlock Text="Логин"/>
+  <TextBox x:Name="UserName" MaxLength="50" Margin="0,3,0,8"/>
+  <TextBlock Text="Пароль"/>
+  <PasswordBox x:Name="Secret" MaxLength="80" Margin="0,3,0,5"/>
+  <TextBlock x:Name="Error" MinHeight="20"/>
+  <Button Content="Войти" Click="Enter" IsDefault="True" Height="25"/>
+ </StackPanel>
+</Window>
